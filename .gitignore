@@ -1,0 +1,82 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Build and packaged desktop app outputs
+build/
+dist/
+*.spec
+*.manifest
+*.exe
+*.dll
+*.pyd
+
+# Training outputs and model checkpoints
+runs/
+checkpoints/
+weights/
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.tflite
+
+# Dataset download/export archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Keep the annotated COCO dataset splits in git
+!train/
+!train/**
+!valid/
+!valid/**
+!test/
+!test/**
+
+# Local inference/generated outputs
+outputs/
+predictions/
+*_mask.png
+*.mask.png
+*_overlay.png
+
+# Root-level scratch images; dataset images live under train/valid/test
+/*.jpg
+/*.jpeg
+/*.png
+/*.bmp
+/*.tif
+/*.tiff
+
+# Logs and local reports
+*.log
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
